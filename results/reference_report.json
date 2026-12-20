@@ -1,0 +1,1946 @@
+{
+  "analytics": {
+    "cohorts": [
+      {
+        "cohort": "2025-01",
+        "eligible_customers": 1406,
+        "repeat_30d": 0.8712660028449503,
+        "repeat_customers": 1225
+      },
+      {
+        "cohort": "2025-02",
+        "eligible_customers": 152,
+        "repeat_30d": 0.8486842105263158,
+        "repeat_customers": 129
+      },
+      {
+        "cohort": "2025-03",
+        "eligible_customers": 33,
+        "repeat_30d": 0.7272727272727273,
+        "repeat_customers": 24
+      }
+    ],
+    "customers": [
+      {
+        "customers": 11,
+        "delivered_orders": 11,
+        "frequency_band": "1"
+      },
+      {
+        "customers": 89,
+        "delivered_orders": 238,
+        "frequency_band": "2-3"
+      },
+      {
+        "customers": 1500,
+        "delivered_orders": 17626,
+        "frequency_band": "4+"
+      }
+    ],
+    "daily": [
+      {
+        "day": "2025-01-01",
+        "late_rate_delivered": 0.25806451612903225,
+        "net_order_cents": 471635,
+        "orders": 129
+      },
+      {
+        "day": "2025-01-02",
+        "late_rate_delivered": 0.34710743801652894,
+        "net_order_cents": 512040,
+        "orders": 127
+      },
+      {
+        "day": "2025-01-03",
+        "late_rate_delivered": 0.29310344827586204,
+        "net_order_cents": 462053,
+        "orders": 121
+      },
+      {
+        "day": "2025-01-04",
+        "late_rate_delivered": 0.2727272727272727,
+        "net_order_cents": 601740,
+        "orders": 162
+      },
+      {
+        "day": "2025-01-05",
+        "late_rate_delivered": 0.2737430167597765,
+        "net_order_cents": 713479,
+        "orders": 186
+      },
+      {
+        "day": "2025-01-06",
+        "late_rate_delivered": 0.28346456692913385,
+        "net_order_cents": 510136,
+        "orders": 132
+      },
+      {
+        "day": "2025-01-07",
+        "late_rate_delivered": 0.5135135135135135,
+        "net_order_cents": 414563,
+        "orders": 125
+      },
+      {
+        "day": "2025-01-08",
+        "late_rate_delivered": 0.3125,
+        "net_order_cents": 568248,
+        "orders": 149
+      },
+      {
+        "day": "2025-01-09",
+        "late_rate_delivered": 0.33884297520661155,
+        "net_order_cents": 453352,
+        "orders": 124
+      },
+      {
+        "day": "2025-01-10",
+        "late_rate_delivered": 0.3,
+        "net_order_cents": 436451,
+        "orders": 122
+      },
+      {
+        "day": "2025-01-11",
+        "late_rate_delivered": 0.26666666666666666,
+        "net_order_cents": 650786,
+        "orders": 174
+      },
+      {
+        "day": "2025-01-12",
+        "late_rate_delivered": 0.3611111111111111,
+        "net_order_cents": 630005,
+        "orders": 191
+      },
+      {
+        "day": "2025-01-13",
+        "late_rate_delivered": 0.359375,
+        "net_order_cents": 507267,
+        "orders": 132
+      },
+      {
+        "day": "2025-01-14",
+        "late_rate_delivered": 0.30708661417322836,
+        "net_order_cents": 498565,
+        "orders": 134
+      },
+      {
+        "day": "2025-01-15",
+        "late_rate_delivered": 0.26717557251908397,
+        "net_order_cents": 488017,
+        "orders": 137
+      },
+      {
+        "day": "2025-01-16",
+        "late_rate_delivered": 0.3197278911564626,
+        "net_order_cents": 552704,
+        "orders": 153
+      },
+      {
+        "day": "2025-01-17",
+        "late_rate_delivered": 0.30666666666666664,
+        "net_order_cents": 603168,
+        "orders": 157
+      },
+      {
+        "day": "2025-01-18",
+        "late_rate_delivered": 0.3160919540229885,
+        "net_order_cents": 674663,
+        "orders": 180
+      },
+      {
+        "day": "2025-01-19",
+        "late_rate_delivered": 0.3181818181818182,
+        "net_order_cents": 665422,
+        "orders": 188
+      },
+      {
+        "day": "2025-01-20",
+        "late_rate_delivered": 0.3253968253968254,
+        "net_order_cents": 454577,
+        "orders": 131
+      },
+      {
+        "day": "2025-01-21",
+        "late_rate_delivered": 0.30701754385964913,
+        "net_order_cents": 486773,
+        "orders": 126
+      },
+      {
+        "day": "2025-01-22",
+        "late_rate_delivered": 0.3533834586466165,
+        "net_order_cents": 542816,
+        "orders": 137
+      },
+      {
+        "day": "2025-01-23",
+        "late_rate_delivered": 0.3082706766917293,
+        "net_order_cents": 516015,
+        "orders": 144
+      },
+      {
+        "day": "2025-01-24",
+        "late_rate_delivered": 0.24806201550387597,
+        "net_order_cents": 465189,
+        "orders": 136
+      },
+      {
+        "day": "2025-01-25",
+        "late_rate_delivered": 0.3006134969325153,
+        "net_order_cents": 651599,
+        "orders": 173
+      },
+      {
+        "day": "2025-01-26",
+        "late_rate_delivered": 0.30405405405405406,
+        "net_order_cents": 572222,
+        "orders": 156
+      },
+      {
+        "day": "2025-01-27",
+        "late_rate_delivered": 0.36220472440944884,
+        "net_order_cents": 512708,
+        "orders": 131
+      },
+      {
+        "day": "2025-01-28",
+        "late_rate_delivered": 0.48717948717948717,
+        "net_order_cents": 498353,
+        "orders": 131
+      },
+      {
+        "day": "2025-01-29",
+        "late_rate_delivered": 0.5136986301369864,
+        "net_order_cents": 547683,
+        "orders": 156
+      },
+      {
+        "day": "2025-01-30",
+        "late_rate_delivered": 0.25874125874125875,
+        "net_order_cents": 577078,
+        "orders": 150
+      },
+      {
+        "day": "2025-01-31",
+        "late_rate_delivered": 0.2857142857142857,
+        "net_order_cents": 470153,
+        "orders": 128
+      },
+      {
+        "day": "2025-02-01",
+        "late_rate_delivered": 0.3092105263157895,
+        "net_order_cents": 564870,
+        "orders": 160
+      },
+      {
+        "day": "2025-02-02",
+        "late_rate_delivered": 0.2736842105263158,
+        "net_order_cents": 686982,
+        "orders": 196
+      },
+      {
+        "day": "2025-02-03",
+        "late_rate_delivered": 0.5652173913043478,
+        "net_order_cents": 595365,
+        "orders": 146
+      },
+      {
+        "day": "2025-02-04",
+        "late_rate_delivered": 0.5217391304347826,
+        "net_order_cents": 454871,
+        "orders": 126
+      },
+      {
+        "day": "2025-02-05",
+        "late_rate_delivered": 0.25675675675675674,
+        "net_order_cents": 569821,
+        "orders": 154
+      },
+      {
+        "day": "2025-02-06",
+        "late_rate_delivered": 0.33070866141732286,
+        "net_order_cents": 491735,
+        "orders": 129
+      },
+      {
+        "day": "2025-02-07",
+        "late_rate_delivered": 0.34507042253521125,
+        "net_order_cents": 531447,
+        "orders": 145
+      },
+      {
+        "day": "2025-02-08",
+        "late_rate_delivered": 0.4748603351955307,
+        "net_order_cents": 700651,
+        "orders": 188
+      },
+      {
+        "day": "2025-02-09",
+        "late_rate_delivered": 0.36477987421383645,
+        "net_order_cents": 632914,
+        "orders": 165
+      },
+      {
+        "day": "2025-02-10",
+        "late_rate_delivered": 0.2553191489361702,
+        "net_order_cents": 527231,
+        "orders": 142
+      },
+      {
+        "day": "2025-02-11",
+        "late_rate_delivered": 0.3493150684931507,
+        "net_order_cents": 572722,
+        "orders": 151
+      },
+      {
+        "day": "2025-02-12",
+        "late_rate_delivered": 0.3305084745762712,
+        "net_order_cents": 462867,
+        "orders": 127
+      },
+      {
+        "day": "2025-02-13",
+        "late_rate_delivered": 0.3597122302158273,
+        "net_order_cents": 573314,
+        "orders": 148
+      },
+      {
+        "day": "2025-02-14",
+        "late_rate_delivered": 0.3,
+        "net_order_cents": 429166,
+        "orders": 125
+      },
+      {
+        "day": "2025-02-15",
+        "late_rate_delivered": 0.2958579881656805,
+        "net_order_cents": 662570,
+        "orders": 175
+      },
+      {
+        "day": "2025-02-16",
+        "late_rate_delivered": 0.2631578947368421,
+        "net_order_cents": 672761,
+        "orders": 176
+      },
+      {
+        "day": "2025-02-17",
+        "late_rate_delivered": 0.2857142857142857,
+        "net_order_cents": 523442,
+        "orders": 137
+      },
+      {
+        "day": "2025-02-18",
+        "late_rate_delivered": 0.26811594202898553,
+        "net_order_cents": 499209,
+        "orders": 145
+      },
+      {
+        "day": "2025-02-19",
+        "late_rate_delivered": 0.3424657534246575,
+        "net_order_cents": 588990,
+        "orders": 153
+      },
+      {
+        "day": "2025-02-20",
+        "late_rate_delivered": 0.2922077922077922,
+        "net_order_cents": 591506,
+        "orders": 158
+      },
+      {
+        "day": "2025-02-21",
+        "late_rate_delivered": 0.5971223021582733,
+        "net_order_cents": 567206,
+        "orders": 155
+      },
+      {
+        "day": "2025-02-22",
+        "late_rate_delivered": 0.30939226519337015,
+        "net_order_cents": 699482,
+        "orders": 185
+      },
+      {
+        "day": "2025-02-23",
+        "late_rate_delivered": 0.46296296296296297,
+        "net_order_cents": 643153,
+        "orders": 172
+      },
+      {
+        "day": "2025-02-24",
+        "late_rate_delivered": 0.5076923076923077,
+        "net_order_cents": 483739,
+        "orders": 148
+      },
+      {
+        "day": "2025-02-25",
+        "late_rate_delivered": 0.5142857142857142,
+        "net_order_cents": 494679,
+        "orders": 157
+      },
+      {
+        "day": "2025-02-26",
+        "late_rate_delivered": 0.528169014084507,
+        "net_order_cents": 571054,
+        "orders": 156
+      },
+      {
+        "day": "2025-02-27",
+        "late_rate_delivered": 0.296,
+        "net_order_cents": 515101,
+        "orders": 133
+      },
+      {
+        "day": "2025-02-28",
+        "late_rate_delivered": 0.3333333333333333,
+        "net_order_cents": 582023,
+        "orders": 156
+      },
+      {
+        "day": "2025-03-01",
+        "late_rate_delivered": 0.2849162011173184,
+        "net_order_cents": 705396,
+        "orders": 187
+      },
+      {
+        "day": "2025-03-02",
+        "late_rate_delivered": 0.3611111111111111,
+        "net_order_cents": 711219,
+        "orders": 186
+      },
+      {
+        "day": "2025-03-03",
+        "late_rate_delivered": 0.3333333333333333,
+        "net_order_cents": 580400,
+        "orders": 152
+      },
+      {
+        "day": "2025-03-04",
+        "late_rate_delivered": 0.27388535031847133,
+        "net_order_cents": 592584,
+        "orders": 160
+      },
+      {
+        "day": "2025-03-05",
+        "late_rate_delivered": 0.34265734265734266,
+        "net_order_cents": 579307,
+        "orders": 148
+      },
+      {
+        "day": "2025-03-06",
+        "late_rate_delivered": 0.31343283582089554,
+        "net_order_cents": 512354,
+        "orders": 141
+      },
+      {
+        "day": "2025-03-07",
+        "late_rate_delivered": 0.40601503759398494,
+        "net_order_cents": 501377,
+        "orders": 136
+      },
+      {
+        "day": "2025-03-08",
+        "late_rate_delivered": 0.6081871345029239,
+        "net_order_cents": 702404,
+        "orders": 187
+      },
+      {
+        "day": "2025-03-09",
+        "late_rate_delivered": 0.3161290322580645,
+        "net_order_cents": 577638,
+        "orders": 163
+      },
+      {
+        "day": "2025-03-10",
+        "late_rate_delivered": 0.3283582089552239,
+        "net_order_cents": 546012,
+        "orders": 139
+      },
+      {
+        "day": "2025-03-11",
+        "late_rate_delivered": 0.2642857142857143,
+        "net_order_cents": 547157,
+        "orders": 145
+      },
+      {
+        "day": "2025-03-12",
+        "late_rate_delivered": 0.5074626865671642,
+        "net_order_cents": 515502,
+        "orders": 149
+      },
+      {
+        "day": "2025-03-13",
+        "late_rate_delivered": 0.3037037037037037,
+        "net_order_cents": 492245,
+        "orders": 145
+      },
+      {
+        "day": "2025-03-14",
+        "late_rate_delivered": 0.23270440251572327,
+        "net_order_cents": 593842,
+        "orders": 165
+      },
+      {
+        "day": "2025-03-15",
+        "late_rate_delivered": 0.3350253807106599,
+        "net_order_cents": 733861,
+        "orders": 201
+      },
+      {
+        "day": "2025-03-16",
+        "late_rate_delivered": 0.3314917127071823,
+        "net_order_cents": 724652,
+        "orders": 190
+      },
+      {
+        "day": "2025-03-17",
+        "late_rate_delivered": 0.30246913580246915,
+        "net_order_cents": 674605,
+        "orders": 165
+      },
+      {
+        "day": "2025-03-18",
+        "late_rate_delivered": 0.27906976744186046,
+        "net_order_cents": 544203,
+        "orders": 131
+      },
+      {
+        "day": "2025-03-19",
+        "late_rate_delivered": 0.3,
+        "net_order_cents": 584436,
+        "orders": 155
+      },
+      {
+        "day": "2025-03-20",
+        "late_rate_delivered": 0.2913907284768212,
+        "net_order_cents": 573697,
+        "orders": 158
+      },
+      {
+        "day": "2025-03-21",
+        "late_rate_delivered": 0.2670807453416149,
+        "net_order_cents": 672848,
+        "orders": 162
+      },
+      {
+        "day": "2025-03-22",
+        "late_rate_delivered": 0.27071823204419887,
+        "net_order_cents": 673624,
+        "orders": 191
+      },
+      {
+        "day": "2025-03-23",
+        "late_rate_delivered": 0.3225806451612903,
+        "net_order_cents": 690235,
+        "orders": 191
+      },
+      {
+        "day": "2025-03-24",
+        "late_rate_delivered": 0.3208955223880597,
+        "net_order_cents": 494567,
+        "orders": 138
+      },
+      {
+        "day": "2025-03-25",
+        "late_rate_delivered": 0.3416149068322981,
+        "net_order_cents": 622493,
+        "orders": 167
+      },
+      {
+        "day": "2025-03-26",
+        "late_rate_delivered": 0.5337837837837838,
+        "net_order_cents": 542680,
+        "orders": 156
+      },
+      {
+        "day": "2025-03-27",
+        "late_rate_delivered": 0.3312883435582822,
+        "net_order_cents": 613710,
+        "orders": 170
+      },
+      {
+        "day": "2025-03-28",
+        "late_rate_delivered": 0.26153846153846155,
+        "net_order_cents": 457535,
+        "orders": 133
+      },
+      {
+        "day": "2025-03-29",
+        "late_rate_delivered": 0.49079754601226994,
+        "net_order_cents": 685893,
+        "orders": 177
+      },
+      {
+        "day": "2025-03-30",
+        "late_rate_delivered": 0.49489795918367346,
+        "net_order_cents": 728404,
+        "orders": 205
+      },
+      {
+        "day": "2025-03-31",
+        "late_rate_delivered": 0.5486111111111112,
+        "net_order_cents": 576762,
+        "orders": 153
+      },
+      {
+        "day": "2025-04-01",
+        "late_rate_delivered": 0.31654676258992803,
+        "net_order_cents": 512788,
+        "orders": 142
+      },
+      {
+        "day": "2025-04-02",
+        "late_rate_delivered": 0.6370370370370371,
+        "net_order_cents": 535244,
+        "orders": 148
+      },
+      {
+        "day": "2025-04-03",
+        "late_rate_delivered": 0.3161764705882353,
+        "net_order_cents": 522655,
+        "orders": 145
+      },
+      {
+        "day": "2025-04-04",
+        "late_rate_delivered": 0.32098765432098764,
+        "net_order_cents": 624243,
+        "orders": 168
+      },
+      {
+        "day": "2025-04-05",
+        "late_rate_delivered": 0.3592814371257485,
+        "net_order_cents": 626801,
+        "orders": 180
+      },
+      {
+        "day": "2025-04-06",
+        "late_rate_delivered": 0.3489583333333333,
+        "net_order_cents": 772262,
+        "orders": 200
+      },
+      {
+        "day": "2025-04-07",
+        "late_rate_delivered": 0.29577464788732394,
+        "net_order_cents": 547766,
+        "orders": 146
+      },
+      {
+        "day": "2025-04-08",
+        "late_rate_delivered": 0.2631578947368421,
+        "net_order_cents": 568328,
+        "orders": 157
+      },
+      {
+        "day": "2025-04-09",
+        "late_rate_delivered": 0.37423312883435583,
+        "net_order_cents": 654541,
+        "orders": 171
+      },
+      {
+        "day": "2025-04-10",
+        "late_rate_delivered": 0.6,
+        "net_order_cents": 527772,
+        "orders": 154
+      },
+      {
+        "day": "2025-04-11",
+        "late_rate_delivered": 0.4461538461538462,
+        "net_order_cents": 518774,
+        "orders": 140
+      },
+      {
+        "day": "2025-04-12",
+        "late_rate_delivered": 0.35555555555555557,
+        "net_order_cents": 702290,
+        "orders": 187
+      },
+      {
+        "day": "2025-04-13",
+        "late_rate_delivered": 0.3516483516483517,
+        "net_order_cents": 700404,
+        "orders": 188
+      },
+      {
+        "day": "2025-04-14",
+        "late_rate_delivered": 0.35172413793103446,
+        "net_order_cents": 573503,
+        "orders": 148
+      },
+      {
+        "day": "2025-04-15",
+        "late_rate_delivered": 0.5625,
+        "net_order_cents": 415023,
+        "orders": 139
+      },
+      {
+        "day": "2025-04-16",
+        "late_rate_delivered": 0.2971014492753623,
+        "net_order_cents": 501268,
+        "orders": 144
+      },
+      {
+        "day": "2025-04-17",
+        "late_rate_delivered": 0.25675675675675674,
+        "net_order_cents": 547492,
+        "orders": 154
+      },
+      {
+        "day": "2025-04-18",
+        "late_rate_delivered": 0.5801526717557252,
+        "net_order_cents": 521782,
+        "orders": 144
+      },
+      {
+        "day": "2025-04-19",
+        "late_rate_delivered": 0.3048128342245989,
+        "net_order_cents": 715951,
+        "orders": 192
+      },
+      {
+        "day": "2025-04-20",
+        "late_rate_delivered": 0.38461538461538464,
+        "net_order_cents": 713223,
+        "orders": 189
+      },
+      {
+        "day": "2025-04-21",
+        "late_rate_delivered": 0.3128834355828221,
+        "net_order_cents": 653122,
+        "orders": 167
+      },
+      {
+        "day": "2025-04-22",
+        "late_rate_delivered": 0.2716049382716049,
+        "net_order_cents": 673452,
+        "orders": 169
+      },
+      {
+        "day": "2025-04-23",
+        "late_rate_delivered": 0.35294117647058826,
+        "net_order_cents": 661273,
+        "orders": 173
+      },
+      {
+        "day": "2025-04-24",
+        "late_rate_delivered": 0.32061068702290074,
+        "net_order_cents": 543064,
+        "orders": 137
+      },
+      {
+        "day": "2025-04-25",
+        "late_rate_delivered": 0.2986111111111111,
+        "net_order_cents": 623190,
+        "orders": 153
+      },
+      {
+        "day": "2025-04-26",
+        "late_rate_delivered": 0.3247422680412371,
+        "net_order_cents": 728265,
+        "orders": 208
+      },
+      {
+        "day": "2025-04-27",
+        "late_rate_delivered": 0.3352941176470588,
+        "net_order_cents": 649410,
+        "orders": 184
+      },
+      {
+        "day": "2025-04-28",
+        "late_rate_delivered": 0.3161290322580645,
+        "net_order_cents": 573564,
+        "orders": 159
+      },
+      {
+        "day": "2025-04-29",
+        "late_rate_delivered": 0.3188405797101449,
+        "net_order_cents": 552390,
+        "orders": 142
+      },
+      {
+        "day": "2025-04-30",
+        "late_rate_delivered": 0.5170068027210885,
+        "net_order_cents": 518867,
+        "orders": 156
+      }
+    ],
+    "kpis": [
+      {
+        "cancellation_rate": 0.04717484008528785,
+        "cancelled": 885,
+        "delivered": 17875,
+        "delivered_aov_cents": 3878.5275524475524,
+        "late_rate_delivered": 0.35188811188811187,
+        "mean_delivery_min": 42.90165034965035,
+        "net_order_cents": 69328680,
+        "orders": 18760
+      }
+    ],
+    "pricing": [
+      {
+        "discount_cents": 1015557,
+        "fee_cents": 1072750,
+        "gross_food_cents": 16652267,
+        "month": "2025-01",
+        "net_order_cents": 16709460,
+        "orders": 4522
+      },
+      {
+        "discount_cents": 955371,
+        "fee_cents": 1022206,
+        "gross_food_cents": 15822036,
+        "month": "2025-02",
+        "net_order_cents": 15888871,
+        "orders": 4308
+      },
+      {
+        "discount_cents": 1145078,
+        "fee_cents": 1216230,
+        "gross_food_cents": 18680490,
+        "month": "2025-03",
+        "net_order_cents": 18751642,
+        "orders": 5046
+      },
+      {
+        "discount_cents": 1095116,
+        "fee_cents": 1155141,
+        "gross_food_cents": 17918682,
+        "month": "2025-04",
+        "net_order_cents": 17978707,
+        "orders": 4884
+      }
+    ],
+    "restaurants": [
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.43823529411764706,
+        "mean_prep_min": 24.764705882352942,
+        "net_order_cents": 1312612,
+        "orders": 350,
+        "restaurant_id": 10,
+        "zone": "Central"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.28313253012048195,
+        "mean_prep_min": 21.17168674698795,
+        "net_order_cents": 1259703,
+        "orders": 346,
+        "restaurant_id": 32,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.48923076923076925,
+        "mean_prep_min": 25.62153846153846,
+        "net_order_cents": 1262893,
+        "orders": 343,
+        "restaurant_id": 49,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.3161094224924012,
+        "mean_prep_min": 21.066869300911854,
+        "net_order_cents": 1248591,
+        "orders": 341,
+        "restaurant_id": 31,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.48,
+        "mean_prep_min": 25.716923076923077,
+        "net_order_cents": 1175902,
+        "orders": 338,
+        "restaurant_id": 20,
+        "zone": "Central"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.2302839116719243,
+        "mean_prep_min": 18.473186119873816,
+        "net_order_cents": 1220633,
+        "orders": 334,
+        "restaurant_id": 60,
+        "zone": "Central"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.3535031847133758,
+        "mean_prep_min": 21.621019108280255,
+        "net_order_cents": 1200051,
+        "orders": 332,
+        "restaurant_id": 59,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.44936708860759494,
+        "mean_prep_min": 24.069620253164558,
+        "net_order_cents": 1248694,
+        "orders": 330,
+        "restaurant_id": 12,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.25157232704402516,
+        "mean_prep_min": 20.141509433962263,
+        "net_order_cents": 1245761,
+        "orders": 329,
+        "restaurant_id": 14,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.3247588424437299,
+        "mean_prep_min": 21.125401929260452,
+        "net_order_cents": 1209297,
+        "orders": 329,
+        "restaurant_id": 21,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.23717948717948717,
+        "mean_prep_min": 19.641025641025642,
+        "net_order_cents": 1223883,
+        "orders": 328,
+        "restaurant_id": 40,
+        "zone": "Central"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.40064102564102566,
+        "mean_prep_min": 23.147435897435898,
+        "net_order_cents": 1214742,
+        "orders": 327,
+        "restaurant_id": 6,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.42628205128205127,
+        "mean_prep_min": 25.34294871794872,
+        "net_order_cents": 1195449,
+        "orders": 327,
+        "restaurant_id": 22,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.2468354430379747,
+        "mean_prep_min": 20.408227848101266,
+        "net_order_cents": 1233835,
+        "orders": 326,
+        "restaurant_id": 39,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.3051948051948052,
+        "mean_prep_min": 21.02922077922078,
+        "net_order_cents": 1164204,
+        "orders": 326,
+        "restaurant_id": 44,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.44904458598726116,
+        "mean_prep_min": 25.00955414012739,
+        "net_order_cents": 1225366,
+        "orders": 324,
+        "restaurant_id": 8,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.33114754098360655,
+        "mean_prep_min": 21.904918032786885,
+        "net_order_cents": 1235425,
+        "orders": 324,
+        "restaurant_id": 54,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.24358974358974358,
+        "mean_prep_min": 19.96474358974359,
+        "net_order_cents": 1186296,
+        "orders": 322,
+        "restaurant_id": 45,
+        "zone": "Central"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.474025974025974,
+        "mean_prep_min": 24.301948051948052,
+        "net_order_cents": 1163984,
+        "orders": 322,
+        "restaurant_id": 46,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.5098039215686274,
+        "mean_prep_min": 25.19934640522876,
+        "net_order_cents": 1253654,
+        "orders": 321,
+        "restaurant_id": 1,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.2633333333333333,
+        "mean_prep_min": 18.373333333333335,
+        "net_order_cents": 1091572,
+        "orders": 320,
+        "restaurant_id": 26,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.2483221476510067,
+        "mean_prep_min": 19.375838926174495,
+        "net_order_cents": 1177395,
+        "orders": 319,
+        "restaurant_id": 29,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.38688524590163936,
+        "mean_prep_min": 22.495081967213114,
+        "net_order_cents": 1236086,
+        "orders": 318,
+        "restaurant_id": 34,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.2483221476510067,
+        "mean_prep_min": 19.33221476510067,
+        "net_order_cents": 1141487,
+        "orders": 318,
+        "restaurant_id": 47,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.313915857605178,
+        "mean_prep_min": 21.699029126213592,
+        "net_order_cents": 1261558,
+        "orders": 317,
+        "restaurant_id": 7,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.5436241610738255,
+        "mean_prep_min": 24.815436241610737,
+        "net_order_cents": 1091414,
+        "orders": 317,
+        "restaurant_id": 16,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.38,
+        "mean_prep_min": 22.93,
+        "net_order_cents": 1183031,
+        "orders": 316,
+        "restaurant_id": 3,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.4605263157894737,
+        "mean_prep_min": 25.1875,
+        "net_order_cents": 1150894,
+        "orders": 316,
+        "restaurant_id": 52,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.55,
+        "mean_prep_min": 26.15,
+        "net_order_cents": 1135762,
+        "orders": 314,
+        "restaurant_id": 19,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.22591362126245848,
+        "mean_prep_min": 19.750830564784053,
+        "net_order_cents": 1174212,
+        "orders": 314,
+        "restaurant_id": 43,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.3675496688741722,
+        "mean_prep_min": 22.281456953642383,
+        "net_order_cents": 1201058,
+        "orders": 314,
+        "restaurant_id": 53,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.2842809364548495,
+        "mean_prep_min": 20.140468227424748,
+        "net_order_cents": 1161895,
+        "orders": 313,
+        "restaurant_id": 27,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.29292929292929293,
+        "mean_prep_min": 21.141414141414142,
+        "net_order_cents": 1196199,
+        "orders": 312,
+        "restaurant_id": 17,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.31756756756756754,
+        "mean_prep_min": 21.824324324324323,
+        "net_order_cents": 1149850,
+        "orders": 311,
+        "restaurant_id": 58,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.33916083916083917,
+        "mean_prep_min": 22.052447552447553,
+        "net_order_cents": 1113546,
+        "orders": 310,
+        "restaurant_id": 15,
+        "zone": "Central"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.2745762711864407,
+        "mean_prep_min": 20.552542372881355,
+        "net_order_cents": 1197922,
+        "orders": 310,
+        "restaurant_id": 23,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.22772277227722773,
+        "mean_prep_min": 19.155115511551156,
+        "net_order_cents": 1173379,
+        "orders": 309,
+        "restaurant_id": 9,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.26262626262626265,
+        "mean_prep_min": 19.801346801346803,
+        "net_order_cents": 1184714,
+        "orders": 308,
+        "restaurant_id": 13,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.3680555555555556,
+        "mean_prep_min": 21.23263888888889,
+        "net_order_cents": 1135982,
+        "orders": 307,
+        "restaurant_id": 25,
+        "zone": "Central"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.2664359861591695,
+        "mean_prep_min": 18.737024221453286,
+        "net_order_cents": 1100022,
+        "orders": 307,
+        "restaurant_id": 28,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.4657534246575342,
+        "mean_prep_min": 24.623287671232877,
+        "net_order_cents": 1157894,
+        "orders": 306,
+        "restaurant_id": 42,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.40559440559440557,
+        "mean_prep_min": 22.706293706293707,
+        "net_order_cents": 1103766,
+        "orders": 306,
+        "restaurant_id": 56,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.2708333333333333,
+        "mean_prep_min": 20.61111111111111,
+        "net_order_cents": 1096258,
+        "orders": 305,
+        "restaurant_id": 38,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.37800687285223367,
+        "mean_prep_min": 22.415807560137456,
+        "net_order_cents": 1167017,
+        "orders": 304,
+        "restaurant_id": 2,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.5123674911660777,
+        "mean_prep_min": 23.964664310954063,
+        "net_order_cents": 1063263,
+        "orders": 303,
+        "restaurant_id": 11,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.3170731707317073,
+        "mean_prep_min": 20.822299651567945,
+        "net_order_cents": 1136188,
+        "orders": 300,
+        "restaurant_id": 37,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.3170731707317073,
+        "mean_prep_min": 20.937282229965156,
+        "net_order_cents": 1084856,
+        "orders": 299,
+        "restaurant_id": 35,
+        "zone": "Central"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.24468085106382978,
+        "mean_prep_min": 20.368794326241133,
+        "net_order_cents": 1116832,
+        "orders": 296,
+        "restaurant_id": 24,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.5693950177935944,
+        "mean_prep_min": 25.87544483985765,
+        "net_order_cents": 1088950,
+        "orders": 295,
+        "restaurant_id": 41,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.18518518518518517,
+        "mean_prep_min": 18.303703703703704,
+        "net_order_cents": 1012057,
+        "orders": 292,
+        "restaurant_id": 33,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.22021660649819494,
+        "mean_prep_min": 19.20216606498195,
+        "net_order_cents": 1066593,
+        "orders": 292,
+        "restaurant_id": 57,
+        "zone": "North"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.3971119133574007,
+        "mean_prep_min": 24.054151624548737,
+        "net_order_cents": 1045651,
+        "orders": 291,
+        "restaurant_id": 18,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.34657039711191334,
+        "mean_prep_min": 22.895306859205775,
+        "net_order_cents": 1083934,
+        "orders": 290,
+        "restaurant_id": 48,
+        "zone": "South"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.5412186379928315,
+        "mean_prep_min": 26.043010752688172,
+        "net_order_cents": 1089665,
+        "orders": 290,
+        "restaurant_id": 55,
+        "zone": "Central"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.2222222222222222,
+        "mean_prep_min": 19.414814814814815,
+        "net_order_cents": 1099154,
+        "orders": 289,
+        "restaurant_id": 30,
+        "zone": "Central"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.23104693140794225,
+        "mean_prep_min": 18.404332129963898,
+        "net_order_cents": 1100488,
+        "orders": 289,
+        "restaurant_id": 36,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Cafe",
+        "late_rate_delivered": 0.45985401459854014,
+        "mean_prep_min": 25.036496350364963,
+        "net_order_cents": 1087451,
+        "orders": 289,
+        "restaurant_id": 50,
+        "zone": "Central"
+      },
+      {
+        "cuisine": "Pizza",
+        "late_rate_delivered": 0.4166666666666667,
+        "mean_prep_min": 22.463768115942027,
+        "net_order_cents": 1012880,
+        "orders": 286,
+        "restaurant_id": 51,
+        "zone": "East"
+      },
+      {
+        "cuisine": "Indian",
+        "late_rate_delivered": 0.2661596958174905,
+        "mean_prep_min": 20.85551330798479,
+        "net_order_cents": 989802,
+        "orders": 275,
+        "restaurant_id": 4,
+        "zone": "West"
+      },
+      {
+        "cuisine": "Asian",
+        "late_rate_delivered": 0.4674329501915709,
+        "mean_prep_min": 25.743295019157088,
+        "net_order_cents": 987028,
+        "orders": 274,
+        "restaurant_id": 5,
+        "zone": "Central"
+      }
+    ],
+    "segments": [
+      {
+        "delivered": 1356,
+        "late_rate_delivered": 0.21902654867256638,
+        "mean_delivery_min": 39.51032448377581,
+        "mean_prep_min": 20.158554572271388,
+        "mean_travel_min": 19.351769911504423,
+        "net_order_cents": 5206403,
+        "orders": 1399,
+        "peak": 0,
+        "zone": "Central"
+      },
+      {
+        "delivered": 2195,
+        "late_rate_delivered": 0.4482915717539863,
+        "mean_delivery_min": 45.20227790432802,
+        "mean_prep_min": 23.769476082004555,
+        "mean_travel_min": 21.432801822323462,
+        "net_order_cents": 8510605,
+        "orders": 2331,
+        "peak": 1,
+        "zone": "Central"
+      },
+      {
+        "delivered": 1374,
+        "late_rate_delivered": 0.28093158660844253,
+        "mean_delivery_min": 41.26055312954876,
+        "mean_prep_min": 20.679039301310045,
+        "mean_travel_min": 20.58151382823872,
+        "net_order_cents": 5271558,
+        "orders": 1413,
+        "peak": 0,
+        "zone": "East"
+      },
+      {
+        "delivered": 2193,
+        "late_rate_delivered": 0.49566803465572273,
+        "mean_delivery_min": 46.27268581851345,
+        "mean_prep_min": 23.829457364341085,
+        "mean_travel_min": 22.443228454172367,
+        "net_order_cents": 8371043,
+        "orders": 2343,
+        "peak": 1,
+        "zone": "East"
+      },
+      {
+        "delivered": 1360,
+        "late_rate_delivered": 0.21102941176470588,
+        "mean_delivery_min": 39.538970588235294,
+        "mean_prep_min": 20.11544117647059,
+        "mean_travel_min": 19.423529411764704,
+        "net_order_cents": 5342870,
+        "orders": 1412,
+        "peak": 0,
+        "zone": "North"
+      },
+      {
+        "delivered": 2254,
+        "late_rate_delivered": 0.4272404614019521,
+        "mean_delivery_min": 44.808340727595386,
+        "mean_prep_min": 23.34383318544809,
+        "mean_travel_min": 21.464507542147295,
+        "net_order_cents": 8800701,
+        "orders": 2369,
+        "peak": 1,
+        "zone": "North"
+      },
+      {
+        "delivered": 1306,
+        "late_rate_delivered": 0.18300153139356815,
+        "mean_delivery_min": 38.8093415007657,
+        "mean_prep_min": 19.274119448698315,
+        "mean_travel_min": 19.535222052067382,
+        "net_order_cents": 5047337,
+        "orders": 1348,
+        "peak": 0,
+        "zone": "South"
+      },
+      {
+        "delivered": 2200,
+        "late_rate_delivered": 0.39045454545454544,
+        "mean_delivery_min": 43.908181818181816,
+        "mean_prep_min": 22.69818181818182,
+        "mean_travel_min": 21.21,
+        "net_order_cents": 8606738,
+        "orders": 2334,
+        "peak": 1,
+        "zone": "South"
+      },
+      {
+        "delivered": 1376,
+        "late_rate_delivered": 0.20130813953488372,
+        "mean_delivery_min": 39.05595930232558,
+        "mean_prep_min": 19.774709302325583,
+        "mean_travel_min": 19.28125,
+        "net_order_cents": 5429193,
+        "orders": 1423,
+        "peak": 0,
+        "zone": "West"
+      },
+      {
+        "delivered": 2261,
+        "late_rate_delivered": 0.4029190623617868,
+        "mean_delivery_min": 44.276426360017695,
+        "mean_prep_min": 22.74701459531181,
+        "mean_travel_min": 21.529411764705884,
+        "net_order_cents": 8742232,
+        "orders": 2388,
+        "peak": 1,
+        "zone": "West"
+      }
+    ]
+  },
+  "dataset": "synthetic-v1",
+  "generator": {
+    "duplicate_rows": 38,
+    "generated_unique": 18760,
+    "invalid_rows": 7
+  },
+  "integrity": {
+    "missing_rain": 710,
+    "net_order_cents": 69328680,
+    "orders": 18760
+  },
+  "model": {
+    "all_rain_missing": {
+      "bias": -0.5565308362127163,
+      "mae": 5.348206676734681,
+      "p90_absolute_error": 11.191222710780952,
+      "rmse": 6.685181981257639
+    },
+    "calibration_radius_min": 10.264757826481286,
+    "day_weighted_mae_gain_ci95": [
+      3.3391172717251547,
+      3.7999127921136977
+    ],
+    "interval_width_min": 20.529515652962573,
+    "limitations": "Conditional delivered-order model; cancellations excluded. Daily top-10% retrospective triage assumes daily batch, not real-time scheduling. Coverage not guaranteed under temporal shift.",
+    "permutation_mae_increase": {
+      "couriers": 0.05952652568646748,
+      "cuisine": 0.01353020374685503,
+      "distance_m": 4.204161294467561,
+      "items": 1.1872135847785448,
+      "minute": -8.75348033950729e-06,
+      "peak": -0.0003541802410300221,
+      "queue": 1.507878825864293,
+      "rain": 0.44877322946212156,
+      "weekday": -7.142319968913568e-05,
+      "zone": 0.11846184882409964
+    },
+    "selected": "ridge_1",
+    "split": [
+      {
+        "end": "2025-03-01",
+        "n": 8563,
+        "start": "2025-01-01"
+      },
+      {
+        "end": "2025-03-16",
+        "n": 2300,
+        "start": "2025-03-02"
+      },
+      {
+        "end": "2025-03-31",
+        "n": 2359,
+        "start": "2025-03-17"
+      },
+      {
+        "end": "2025-04-30",
+        "n": 4653,
+        "start": "2025-04-01"
+      }
+    ],
+    "test": {
+      "distance_band": {
+        "bias": -0.7309262841177735,
+        "mae": 6.978508489146787,
+        "p90_absolute_error": 14.0,
+        "rmse": 8.680554760369617
+      },
+      "median": {
+        "bias": -0.2452181388351601,
+        "mae": 8.679346658070063,
+        "p90_absolute_error": 18.0,
+        "rmse": 10.75218578930801
+      },
+      "selected": {
+        "bias": -0.646939127780848,
+        "mae": 5.112057199644233,
+        "p90_absolute_error": 10.642190210589046,
+        "rmse": 6.398188138175051
+      }
+    },
+    "test_interval_coverage": 0.8897485493230174,
+    "test_late": 1699,
+    "triage": {
+      "distance_m": {
+        "flagged": 454,
+        "late_captured": 298,
+        "precision": 0.6563876651982379,
+        "recall": 0.1753972925250147
+      },
+      "random": {
+        "flagged": 454,
+        "late_captured": 157,
+        "precision": 0.3458149779735683,
+        "recall": 0.0924072984108299
+      },
+      "risk_score": {
+        "flagged": 454,
+        "late_captured": 415,
+        "precision": 0.9140969162995595,
+        "recall": 0.2442613301942319
+      }
+    },
+    "validation": {
+      "distance_band": {
+        "bias": 0.1408695652173913,
+        "mae": 6.8191304347826085,
+        "p90_absolute_error": 14.0,
+        "rmse": 8.504883507624362
+      },
+      "hgb_15": {
+        "bias": -0.04931687761046523,
+        "mae": 4.969716239196205,
+        "p90_absolute_error": 10.341812500096772,
+        "rmse": 6.23598457212731
+      },
+      "hgb_31": {
+        "bias": -0.05403878541353432,
+        "mae": 5.01309412996331,
+        "p90_absolute_error": 10.526305743663487,
+        "rmse": 6.273709283404678
+      },
+      "median": {
+        "bias": -0.8443478260869566,
+        "mae": 8.655652173913044,
+        "p90_absolute_error": 17.0,
+        "rmse": 10.679276966243508
+      },
+      "ridge_1": {
+        "bias": -0.0618303677631421,
+        "mae": 4.963642035674886,
+        "p90_absolute_error": 10.269393488721473,
+        "rmse": 6.24282648703292
+      },
+      "ridge_30": {
+        "bias": -0.06235906242293518,
+        "mae": 4.963774642923241,
+        "p90_absolute_error": 10.284426362830196,
+        "rmse": 6.243075264968213
+      }
+    },
+    "weekly_errors": {
+      "0": {
+        "bias": -0.7606389790846415,
+        "coverage": 0.8779123951537745,
+        "mae": 5.173557422325942,
+        "n": 1073,
+        "p90_absolute_error": 11.063963067212278,
+        "rmse": 6.50287476921864
+      },
+      "1": {
+        "bias": -0.6557450746546719,
+        "coverage": 0.8937728937728938,
+        "mae": 5.141659901373294,
+        "n": 1092,
+        "p90_absolute_error": 10.577915980074703,
+        "rmse": 6.345650291599401
+      },
+      "2": {
+        "bias": -0.5106074377967631,
+        "coverage": 0.8848653667595172,
+        "mae": 5.070994101709467,
+        "n": 1077,
+        "p90_absolute_error": 10.730928503179658,
+        "rmse": 6.382362454913547
+      },
+      "3": {
+        "bias": -0.6364703772004313,
+        "coverage": 0.9040852575488455,
+        "mae": 4.944535024631597,
+        "n": 1126,
+        "p90_absolute_error": 10.14781210808178,
+        "rmse": 6.246521903709783
+      },
+      "4": {
+        "bias": -0.7416795096447846,
+        "coverage": 0.8807017543859649,
+        "mae": 5.5841239937297065,
+        "n": 285,
+        "p90_absolute_error": 11.102891252626252,
+        "rmse": 6.838028900551389
+      }
+    },
+    "zone_errors": {
+      "Central": {
+        "bias": -0.0077734685275776235,
+        "coverage": 0.8849462365591397,
+        "mae": 5.206652399172944,
+        "n": 930,
+        "p90_absolute_error": 11.045441718815356,
+        "rmse": 6.466899748023722
+      },
+      "East": {
+        "bias": -3.87350685637117,
+        "coverage": 0.8280044101433297,
+        "mae": 5.838496967404437,
+        "n": 907,
+        "p90_absolute_error": 12.299150058317801,
+        "rmse": 7.294493160653327
+      },
+      "North": {
+        "bias": 0.4138647119950567,
+        "coverage": 0.917016806722689,
+        "mae": 4.795446531554307,
+        "n": 952,
+        "p90_absolute_error": 9.891953419700476,
+        "rmse": 5.94813592986182
+      },
+      "South": {
+        "bias": -0.08033223595183474,
+        "coverage": 0.9051339285714286,
+        "mae": 4.904132980092572,
+        "n": 896,
+        "p90_absolute_error": 10.102866176497336,
+        "rmse": 6.1464458705987735
+      },
+      "West": {
+        "bias": 0.19449458728157326,
+        "coverage": 0.9111570247933884,
+        "mae": 4.844349608548873,
+        "n": 968,
+        "p90_absolute_error": 9.922323935594072,
+        "rmse": 6.080778920012234
+      }
+    }
+  },
+  "quality": {
+    "duplicate": 38,
+    "input": 18805,
+    "input_sha256": "9577aebe3365aaa058a0850fd1354a9fcbe1eb895afe550a45079cf37f97f252",
+    "inserted": 18760,
+    "rejected": 7,
+    "rejections": [
+      {
+        "line": 18800,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18801,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18802,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18803,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18804,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18805,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18806,
+        "reason": "invalid_domain"
+      }
+    ]
+  },
+  "replay": {
+    "duplicate": 18798,
+    "input": 18805,
+    "input_sha256": "9577aebe3365aaa058a0850fd1354a9fcbe1eb895afe550a45079cf37f97f252",
+    "inserted": 0,
+    "rejected": 7,
+    "rejections": [
+      {
+        "line": 18800,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18801,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18802,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18803,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18804,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18805,
+        "reason": "invalid_domain"
+      },
+      {
+        "line": 18806,
+        "reason": "invalid_domain"
+      }
+    ]
+  },
+  "statistics": {
+    "comparisons": [
+      {
+        "ci95": [
+          4.958864676178519,
+          5.556784487943559
+        ],
+        "contrast": "peak",
+        "difference_min": 5.255867261062625,
+        "holm_p": 5.915855136457306e-21,
+        "paired_days": 120,
+        "paired_wilcoxon_p": 1.9719517121524354e-21,
+        "standardized_paired_effect": 3.1164416842610887
+      },
+      {
+        "ci95": [
+          11.418552653687627,
+          11.93621263183302
+        ],
+        "contrast": "long_distance",
+        "difference_min": 11.677232953440958,
+        "holm_p": 5.915855136457306e-21,
+        "paired_days": 120,
+        "paired_wilcoxon_p": 1.9719517121524354e-21,
+        "standardized_paired_effect": 7.959305310219396
+      },
+      {
+        "ci95": [
+          7.242496430760786,
+          7.829138772588178
+        ],
+        "contrast": "overloaded",
+        "difference_min": 7.546455109566463,
+        "holm_p": 5.915855136457306e-21,
+        "paired_days": 120,
+        "paired_wilcoxon_p": 1.9719517121524354e-21,
+        "standardized_paired_effect": 4.745403523792982
+      }
+    ],
+    "distance_spearman_r": 0.6316414072803164,
+    "limitations": "Day bootstrap assumes independent days; serial dependence and customer/restaurant clustering may invalidate intervals. Wilcoxon tests symmetric paired differences; contrasts not randomized. Rain strata descriptive only.",
+    "rain_strata": [
+      {
+        "mean": 38.61308411214953,
+        "peak": 0,
+        "rain": 0.0,
+        "size": 1070,
+        "zone": "Central"
+      },
+      {
+        "mean": 43.61842105263158,
+        "peak": 0,
+        "rain": 1.0,
+        "size": 228,
+        "zone": "Central"
+      },
+      {
+        "mean": 44.14228799089357,
+        "peak": 1,
+        "rain": 0.0,
+        "size": 1757,
+        "zone": "Central"
+      },
+      {
+        "mean": 50.1266846361186,
+        "peak": 1,
+        "rain": 1.0,
+        "size": 371,
+        "zone": "Central"
+      },
+      {
+        "mean": 40.290528233151186,
+        "peak": 0,
+        "rain": 0.0,
+        "size": 1098,
+        "zone": "East"
+      },
+      {
+        "mean": 45.79220779220779,
+        "peak": 0,
+        "rain": 1.0,
+        "size": 231,
+        "zone": "East"
+      },
+      {
+        "mean": 45.04342653182629,
+        "peak": 1,
+        "rain": 0.0,
+        "size": 1681,
+        "zone": "East"
+      },
+      {
+        "mean": 50.76682692307692,
+        "peak": 1,
+        "rain": 1.0,
+        "size": 416,
+        "zone": "East"
+      },
+      {
+        "mean": 38.349906191369605,
+        "peak": 0,
+        "rain": 0.0,
+        "size": 1066,
+        "zone": "North"
+      },
+      {
+        "mean": 44.52066115702479,
+        "peak": 0,
+        "rain": 1.0,
+        "size": 242,
+        "zone": "North"
+      },
+      {
+        "mean": 43.82539682539682,
+        "peak": 1,
+        "rain": 0.0,
+        "size": 1764,
+        "zone": "North"
+      },
+      {
+        "mean": 48.997555012224936,
+        "peak": 1,
+        "rain": 1.0,
+        "size": 409,
+        "zone": "North"
+      },
+      {
+        "mean": 37.704819277108435,
+        "peak": 0,
+        "rain": 0.0,
+        "size": 996,
+        "zone": "South"
+      },
+      {
+        "mean": 43.31707317073171,
+        "peak": 0,
+        "rain": 1.0,
+        "size": 246,
+        "zone": "South"
+      },
+      {
+        "mean": 43.21993127147766,
+        "peak": 1,
+        "rain": 0.0,
+        "size": 1746,
+        "zone": "South"
+      },
+      {
+        "mean": 47.35654596100279,
+        "peak": 1,
+        "rain": 1.0,
+        "size": 359,
+        "zone": "South"
+      },
+      {
+        "mean": 37.93917050691244,
+        "peak": 0,
+        "rain": 0.0,
+        "size": 1085,
+        "zone": "West"
+      },
+      {
+        "mean": 43.89795918367347,
+        "peak": 0,
+        "rain": 1.0,
+        "size": 245,
+        "zone": "West"
+      },
+      {
+        "mean": 43.28135593220339,
+        "peak": 1,
+        "rain": 0.0,
+        "size": 1770,
+        "zone": "West"
+      },
+      {
+        "mean": 48.40758293838863,
+        "peak": 1,
+        "rain": 1.0,
+        "size": 422,
+        "zone": "West"
+      }
+    ]
+  }
+}
