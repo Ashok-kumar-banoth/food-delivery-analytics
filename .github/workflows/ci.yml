@@ -1,0 +1,65 @@
+name: Reproducible food operations analysis
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.11', '3.12']
+    runs-on: ${{ matrix.os }}
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m foodops.cli run --out work
+      - run: python -m unittest discover -s tests -v
+      - run: python -m foodops.verify results/reference_report.json work/report.json
+      - run: python -m foodops.score --input docs/example_order.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reproduction-${{ matrix.os }}-py${{ matrix.python }}
+          path: |
+            work/report.json
+            work/runtime.json
+  postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: foodops
+          POSTGRES_PASSWORD: local_ci_only
+          POSTGRES_DB: foodops
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready --health-interval 10s --health-timeout 5s --health-retries 5
+    env:
+      PGHOST: localhost
+      PGPORT: '5432'
+      PGUSER: foodops
+      PGPASSWORD: local_ci_only
+      PGDATABASE: foodops
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y postgresql-client
+      - run: python -m pip install -r requirements.txt
+      - run: python -m foodops.cli run --out work
+      - run: python -m foodops.postgres work/orders.sqlite

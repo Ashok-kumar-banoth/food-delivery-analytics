@@ -1,0 +1,24 @@
+# Interview preparation
+
+## 90-second pitch
+I reconstructed a food-delivery analytics case study when original coursework assets were unavailable. The project starts with an auditable synthetic generator and validated transactional star schema; SQL directly defines operational, pricing and cohort KPIs. I compared daily within-group duration gaps with uncertainty and Holm correction, then selected an order-time ETA model strictly on chronological validation. On 4,653 synthetic held-out deliveries Ridge MAE was 5.11 minutes versus 8.68 for the constant median. Calibration, zone drift checks and a fixed-capacity retrospective prioritization experiment connect prediction to operational decisions. All findings are simulation-only.
+
+## Questions and answers
+1. Why a star schema? Fact grain fixes denominator and money accounting; dimension joins support slicing without duplicated records. Unique order ID and FK constraints ensure many-to-one joins; aggregate reconciliation catches accidental row multiplication.
+2. Why int minor currency units? Floating-point additions may cause cent rounding errors. Avoid ambiguity between billed food, discount, fees, payout, revenue and profit.
+3. Why idempotent hashes? Replaying same normalized record changes nothing. A conflicting payload with the same order ID is rejected; mutable event streams would need version/timestamp semantics and explicit late-arrival policy.
+4. Why SQLite? CPU/offline zero-server convenience and cross-platform verification; PostgreSQL compatible warehouse with COPY parity path. No claim of production throughput or PostgreSQL incremental CDC.
+5. What is a late order? Completed duration strictly greater than original promise. Cancellations separate outcome; averaging SQL NULL over completions prevents treating them as punctual.
+6. What is cohort censoring? Follow-up for a 30-day repeat must be fully observed. First seen is not account registration. Exclude same-day-only repeats by explicit definition.
+7. Explain effect sizes and Holm. Difference in minutes is operationally meaningful; standardized paired mean divides by day-gap SD. Holm orders p-values, multiplies by remaining hypotheses and enforces monotonicity, controlling family-wise error without independence between tests. Wilcoxon signed ranks assumes independent symmetric paired differences; bootstrap resamples days not individual orders. No causal claim.
+8. Why temporal split? Train and validation must precede decision horizon; random split mixes future regime and past. Calibration and final test remain separate. Feature pipeline fits imputation/scale/categories only on past records.
+9. MAE vs RMSE? MAE = mean absolute residual, robust relative to squared loss; RMSE = square root mean squared residual, emphasizes large misses. Median minimizes expected absolute error. Ridge minimizes squared loss plus alpha L2 penalty; day-gap improvement measured separately.
+10. Why Ridge beat HGB? Generator predominantly additive; lower variance may win. The validation difference is tiny, not evidence of universal superiority. HGB learns piecewise nonlinear interactions with regularized leaves.
+11. How do conformal intervals work? Calibrate residual order statistic at ceil((n+1)(1-alpha)), interval pred ± radius. Exchangeability required for finite-sample marginal coverage; temporal shift can violate that. Global coverage hides subgroup failures.
+12. How avoid target leakage? Allowlist order-time features, split by calendar date, exclude status and realized times. Fitting only completed records creates selection bias and deployment mismatch; acknowledge inability to know completion.
+13. How is permutation importance interpreted? Randomly perturb one feature and measure MAE increase; correlated features can substitute, shuffling can make impossible feature combinations. Diagnostic, not causal.
+14. Why triage not uplift? Ranking predicted ETA minus promised deadline is not calibrated late probability or an intervention effect; capacity fixed equal for each baseline. Late capture among completed batch not real-time decision. Need A/B trial with guardrails.
+15. What would production need? Real licensed event streams, UTC timestamps and local reporting timezone, late events, cancellation model, monitoring, calibrated cost-based decision thresholds, incremental backfills, privacy controls, role-based access and randomized interventions.
+16. What is unique vs Data Science Fundamentals? This addresses fact/dimension modelling, KPI denominators, reconciliation, statistical business comparisons, time-based reliability and decision budget rather than general classification experiments.
+
+Do not describe the synthetic data as company records, or claim actual retention, financial results, saved costs, deployments, or a Power BI file. Original artifacts unavailable.
